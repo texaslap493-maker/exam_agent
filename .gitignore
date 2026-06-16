@@ -1,0 +1,22 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# Gradio 和 RAG 缓存（你项目中出现的）
+.gradio/
+.rag_cache/
+
+# 证书和密钥
+*.pem
+*.key
+
+# 系统文件和 Word 文档（避免仓库过大）
+*.docx
+*.log
+*.tmp
+
+# 虚拟环境
+venv/
+env/
+.venv/
